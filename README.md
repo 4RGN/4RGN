@@ -1,16 +1,23 @@
 ## Hi there 👋
 
 <!--
-**4RGN/4RGN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Arnold Akpedeye
 
-Here are some ideas to get you started:
+Operations and business development, based in Lagos (WAT). Founder of Prana Business Concerns.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I like turning repetitive, messy work into processes people can follow, with automation where it helps and a person checking where it matters.
+
+What I work with
+
+• Automation: Make, Apify, Claude; also n8n and Zapier
+• Organisation: Notion, Jira, Trello
+• Data: Excel, Power BI; basic SQL and Python
+
+Featured project
+
+Retail lead generation: turns a search term and city into a lead list for human review. [Add repository link]
+
+Contact
+
+arnoldakp@gmail.com
 -->
