@@ -15,7 +15,7 @@ What I work with
 
 Featured project
 
-Retail lead generation: turns a search term and city into a lead list for human review. 
+Retail lead generation: turns a search term and city into a lead list for human review. https://github.com/4RGN/make-retail-lead-gen
 
 Contact
 
